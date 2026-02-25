@@ -1,0 +1,107 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #111;
+    color: white;
+}
+
+header {
+    background-color: #000;
+    padding: 20px;
+    text-align: center;
+}
+
+nav a {
+    color: gold;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: white;
+}
+
+.conteudo {
+    padding: 40px;
+    text-align: center;
+}
+
+.card {
+    background-color: #222;
+    padding: 20px;
+    margin: 20px auto;
+    width: 250px;
+    border-radius: 10px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+    margin: auto;
+}
+
+input, textarea {
+    margin: 10px 0;
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+}
+
+button {
+    padding: 10px;
+    background-color: gold;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: orange;
+}
+
+footer {
+    background-color: #000;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
+
+/* IMAGENS DAS PÁGINAS */
+
+.imagem-pagina {
+    width: 80%;
+    max-width: 600px;
+    margin: 20px auto;
+    display: block;
+    border-radius: 10px;
+}
+
+/* HORÁRIO DE FUNCIONAMENTO */
+
+.horario-funcionamento {
+    margin-top: 40px;
+    padding: 20px;
+    background-color: #2c2c2c;
+    border-radius: 8px;
+    max-width: 400px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.horario-funcionamento h3 {
+    margin-bottom: 15px;
+    color: #c59d5f;
+}
+
+.linha-horario {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 0;
+    border-bottom: 1px solid #444;
+}
+
+.linha-horario:last-child {
+    border-bottom: none;
+}

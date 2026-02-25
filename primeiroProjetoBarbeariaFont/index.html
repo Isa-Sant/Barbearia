@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Barbearia Style</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- CABEÇALHO -->
+    <header class="header">
+        <div class="overlay">
+            <h1>💈 Barbearia Style</h1>
+            <p>Produtos e Serviços Premium</p>
+        </div>
+    </header>
+
+    <!-- SEÇÃO SOBRE -->
+    <section class="sobre">
+        <div class="sobre-container">
+            <img src="./img/corte.jpg.jpg" alt="Homem cortando cabelo">
+            <div class="descricao">
+                <h2>Tradição e Estilo</h2>
+                <p>
+                Localizada no coração da cidade a Barbearia Alura traz para o mercado o que há de melhor para o
+                seu cabelo e barba. Fundada em 2019, a Barbearia Alura já é destaque na cidade e conquista novos
+                clientes a cada dia.
+                </p>
+
+                <p>
+                    Nossa missão é: "Proporcionar auto-estima e qualidade de vida aos clientes".
+                </p>
+                <p>
+                Oferecemos profissionais experientes e antenados às mudanças no mundo da moda. O atendimento
+                possui padrão de excelência e agilidade, garantindo qualidade e satisfação dos nossos clientes.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- AGENDAMENTO -->
+<section class="agendamento">
+    <h2>📅 Agende seu Horário</h2>
+
+    <div class="form-agendamento">
+        <input type="text" id="nomeCliente" placeholder="Seu nome">
+
+        <select id="servico">
+            <option value="">Selecione o serviço</option>
+            <option value="Corte Masculino">Corte Masculino</option>
+            <option value="Barba Completa">Barba Completa</option>
+            <option value="Corte + Barba">Corte + Barba</option>
+        </select>
+
+        <input type="date" id="data">
+        <input type="time" id="hora">
+
+        <button onclick="agendar()">Agendar</button>
+    </div>
+
+    <ul id="listaAgendamentos"></ul>
+</section>
+
+    <!-- PRODUTOS -->
+    <section class="produtos">
+
+        <div class="card">
+            <h2>Corte Masculino</h2>
+            <p>R$ 40,00</p>
+            <button onclick="adicionarCarrinho('Corte Masculino', 40)">
+                Adicionar
+            </button>
+        </div>
+
+        <div class="card">
+            <h2>Barba Completa</h2>
+            <p>R$ 35,00</p>
+            <button onclick="adicionarCarrinho('Barba Completa', 35)">
+                Adicionar
+            </button>
+        </div>
+
+        <div class="card">
+            <h2>Pomada Modeladora</h2>
+            <p>R$ 25,00</p>
+            <button onclick="adicionarCarrinho('Pomada Modeladora', 25)">
+                Adicionar
+            </button>
+        </div>
+
+    </section>
+
+    <!-- CARRINHO -->
+    <section class="carrinho">
+        <h2>🛒 Carrinho</h2>
+        <ul id="listaCarrinho"></ul>
+        <h3 id="total">Total: R$ 0</h3>
+        <button onclick="finalizarCompra()">Finalizar Compra</button>
+    </section>
+
+    <script src="script.js"></script>
+
+    <div class="botoes-navegacao">
+    <a href="sobre.html">Sobre Nós</a>
+    <a href="servicos.html">Ver Serviços</a>
+    <a href="contato.html">Fale Conosco</a>
+</div>
+
+    <!-- FOOTER -->
+<footer class="footer">
+    <h3>📞 Contato</h3>
+    <p>
+        Telefone:
+        <a href="tel:+5511999999999">(11) 99999-9999</a>
+    </p>
+    <p>
+        Email:
+        <a href="mailto:contato@barbeariastyle.com">
+            contato@barbeariastyle.com
+        </a>
+    </p>
+    <p class="direitos">
+        © 2026 Barbearia Style - Todos os direitos reservados
+    </p>
+</footer>
+</body>
+</html>
